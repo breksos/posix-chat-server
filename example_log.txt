@@ -1,0 +1,39 @@
+2025-05-31 23:29:08 - [STARTUP] Server started on port 5000
+2025-05-31 23:29:11 - [SHUTDOWN] SIGINT received. Disconnecting clients and shutting down.
+2025-05-31 23:29:11 - [SHUTDOWN] SIGINT received. Disconnecting 0 clients, saving logs.
+2025-05-31 23:29:13 - [STARTUP] Server started on port 5000
+2025-05-31 23:29:43 - [LOGIN] user 'berk' connected from 127.0.0.1
+2025-05-31 23:29:46 - [REJECTED] Duplicate username attempted: berk
+2025-05-31 23:29:50 - [LOGIN] user 'student' connected from 127.0.0.1
+2025-05-31 23:29:56 - [JOIN] user 'student' joined room 'room1'
+2025-05-31 23:30:00 - [JOIN] user 'berk' joined room 'room1'
+2025-05-31 23:30:06 - [BROADCAST] user 'berk': r]: Message sent to 1 users in room 'room1'[0m
+
+2025-05-31 23:30:17 - [WHISPER] student sent whisper to berk
+2025-05-31 23:30:26 - [ROOM] user 'student' left room 'room1', joined 'room2'
+2025-05-31 23:30:29 - [ROOM] user 'student' left room 'room2', joined 'room1'
+2025-05-31 23:31:01 - [ERROR] File 'test_4mb.txt' from user 'berk' exceeds size limit.
+2025-05-31 23:31:14 - [FILE-QUEUE] Upload 'test_2mb.txt' from 'student' to 'berk' started after 0 seconds in queue
+2025-05-31 23:31:14 - [SEND FILE] 'test_2mb.txt' sent from student to berk (success)
+2025-05-31 23:31:42 - [LOGIN] user 'student2' connected from 127.0.0.1
+2025-05-31 23:31:45 - [REJECT] student2 tried to join full room 'room1'
+2025-05-31 23:32:04 - [ROOM] user 'berk' left room 'room1'
+2025-05-31 23:32:08 - [JOIN] user 'student2' joined room 'room1'
+2025-05-31 23:32:10 - [DISCONNECT] user 'berk' lost connection. Cleaned up resources.
+2025-05-31 23:32:13 - [DISCONNECT] user 'student2' exited.
+2025-05-31 23:32:15 - [SHUTDOWN] SIGINT received. Disconnecting clients and shutting down.
+2025-05-31 23:32:15 - [SHUTDOWN] SIGINT received. Disconnecting 1 clients, saving logs.
+2025-05-31 23:35:29 - [STARTUP] Server started on port 5000
+2025-05-31 23:35:43 - [LOGIN] user 'student1' connected from 127.0.0.1
+2025-05-31 23:35:50 - [LOGIN] user 'student2' connected from 127.0.0.1
+2025-05-31 23:35:56 - [JOIN] user 'student1' joined room 'room1'
+2025-05-31 23:36:01 - [JOIN] user 'student2' joined room 'room1'
+2025-05-31 23:36:06 - [BROADCAST] user 'student1': r]: Message sent to 1 users in room 'room1'[0m
+
+2025-05-31 23:36:14 - [WHISPER] student2 sent whisper to student1
+2025-05-31 23:36:33 - [ERROR] File 'test_4mb.txt' from user 'student2' exceeds size limit.
+2025-05-31 23:36:44 - [FILE-QUEUE] Upload 'test_2mb.txt' from 'student2' to 'student1' started after 0 seconds in queue
+2025-05-31 23:36:45 - [SEND FILE] 'test_2mb.txt' sent from student2 to student1 (success)
+2025-05-31 23:36:58 - [ERROR] Invalid file type 'makefile' from user 'student2'
+2025-05-31 23:37:03 - [SHUTDOWN] SIGINT received. Disconnecting clients and shutting down.
+2025-05-31 23:37:03 - [SHUTDOWN] SIGINT received. Disconnecting 2 clients, saving logs.

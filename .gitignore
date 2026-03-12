@@ -1,0 +1,4 @@
+chatserver
+chatclient
+*.o
+server.log
